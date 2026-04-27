@@ -1,0 +1,449 @@
+*{
+	  font-family: "Roboto", sans-serif;
+	  margin:0;
+	  padding:0;
+}
+.container{
+	max-width:1140px;
+	margin:0 auto;
+}
+.top-header-section img{
+	width:100%;
+}
+.top-header-section .main-column{
+	display: grid;
+    grid-template-columns: 4fr 1fr;
+}
+.top-header-section .right-column{
+	    text-align: right;
+}
+.top-header-section {
+	background-color:#173b69;
+	padding:10px;
+}
+.top-header-section a{
+	color:#fff;
+	text-decoration:none;
+}
+.top-header-section .left-column a{
+	font-size:14px;
+	margin-right:40px;
+}
+.header-section li{
+	list-style:none;
+	display:inline-block;
+	margin-right:40px;
+}
+.header-section li:last-child{
+	margin-right: 0;
+}
+.header-section a{
+	text-decoration:none;
+	color:#000;
+	font-size:16px;
+	text-transform:uppercase;
+	font-weight:bold;
+}
+.header-section .main-column{
+	    display: grid;
+    grid-template-columns: 1fr 6fr;
+    align-items: center;
+}
+.header-section .menu-column{
+	    text-align: right;
+}
+.slider-section .caption{
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+img{
+	width:100%;
+}
+.slider-section .slide{
+	background-size:cover;
+    position: relative;
+}
+.slider-section .main-column{
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 50px;
+    padding: 30px;
+}
+
+.slider-section h4{
+	text-transform:uppercase;
+}
+
+.slider-section h1{
+	text-transform:uppercase;
+	font-size:50px;
+	font-weight:bold;
+}
+.slider-section a{
+	
+    text-decoration: none;
+    background-color: #0070b3;
+    color: #fff;
+    padding: 12px 24px;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.heading h2{
+	text-align:center;
+	padding:20px;
+	text-transform:uppercase;
+	
+}
+.heading .decoretion-image{
+	text-align:center;
+	
+}
+.heading .decoretion-image{
+	height: 50px;
+    width: 80px;
+    padding: 30px;
+    align-items: center;
+}
+
+.heading2 img{
+    height: 40px;
+    width: 200px;
+    padding-top: 30px;
+	text-align:center;
+}
+.heading2 {
+	    text-align: center;
+}
+
+.service-section{
+	padding-top:20px;
+	padding-bottom:20px;
+}
+.service-section .main-column{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+.service-section .label p{
+	background-color:#173B69;
+	color:white;
+	text-align:center;
+	padding:12px 5px;
+	font-size:14px;
+	font-weight:500;
+}
+.service-section .icon-box img{
+	width:80px;
+	height:auto;
+}
+.service-section .icon-box{
+	height:180px;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	padding:20px;
+} 
+.service-section .service-card{
+
+    border: 1px solid #0000001c;
+	transition:.5s;
+}
+.service-section .service-card:hover{
+	box-shadow:0px 0px 6px #1c1414;
+	
+}
+
+.Best-Construction-Companies h2{
+	padding:20px;
+}
+.Best-Construction-Companies{
+	background:url(image/about-bg.jpg);
+	background-size:cover;
+}
+
+ .Best-Construction-Companies .about2 img{
+	 
+    height: 15px;
+    width: 79px;
+}
+
+.Best-Construction-Companies .about-section{
+	    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+}
+.Best-Construction-Companies .about2 a{
+	text-decoration: none;
+    background-color: #0070b3;
+    color: #fff;
+    padding: 12px 24px;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 20px;
+}
+.Best-Construction-Companies .about2 p{
+	  color: #000;
+    margin-top: 10px;
+}
+.inner-banner-section{
+	background: url(image/about-breadcrumb.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding-top: 85px;
+	padding-bottom: 85px;
+	text-align: center;
+
+}
+.inner-banner-section h2{
+    color: #fff;
+    margin-top: 10px;
+}
+.inner-banner-section p{
+    color: #fff;
+    margin-top: 10px;
+}
+.Contact-section input{
+	display:block;
+	width:100%;
+	margin-bottom:20px;
+	padding:10px;
+	
+}
+.Contact-section textarea {
+	display:block;
+	width:100%;
+	height:150px;
+	resize:none;
+	padding:10px;
+	
+}
+.Contact-section .submit-btn{
+	
+    width: auto;
+    background: #012770;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.Contact-section {
+	padding-top:30px;
+}
+.Contact-section .name-email{
+	display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+}
+.Contact-section form{
+	padding-top:20px;
+	padding-bottom:20px;
+}
+.Contact-section p{
+	padding-bottom:20px;
+	color:#000;
+}
+.Contact-section li{
+	list-style:none;
+}
+.Contact-section .left-column p{
+    margin-top:20px;
+ }
+ .Contact-section .main-column{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 40px;
+}
+ 
+ .Contact-section .right-column ul i {
+	 margin-right:10px;
+	
+}
+ .Contact-section .right-column h2{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.Contact-section a{
+	text-decoration:none;
+	color:#000;
+	line-height:20px;
+}
+
+.Contact-section strong{
+	 color:#173a69 !important;
+	}
+
+.Contact-section .right-column ul{
+	line-height:30px;
+}
+.gallery{
+    text-align: center;
+	line-height:40px;
+}
+.gallery img{
+	
+    height: 40px;
+    width: 250px;
+}
+
+
+.gallery2 .main-column{
+	display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 30px;
+    row-gap: 30px;
+	padding-top:30px;
+}
+.gallery2 .main-column img{
+	height:250px;
+	weidth:250px;
+}
+.btn {
+	text-align:center;
+	
+}
+.btn {
+	padding:20px;
+}
+.btn a{
+    text-decoration: none;
+    background-color: #0070b3;
+    color: #fff;
+    padding: 12px 24px;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 20px;
+}
+.footer h2{
+	color:white;
+	font-size:25px;
+	padding-top:70px;
+	padding-bottom:70px;
+	text-align:center;
+}
+.footer {
+	background-color:#173B69;
+	
+}
+.services-inner-banner-section{
+	background:url(image/kitchen.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding-top: 85px;
+	padding-bottom: 85px;
+	text-align: center;
+}
+.services-inner-banner-section h2{
+	color:white;
+	margin-top:10px;
+	
+}
+.services-inner-banner-section p{
+	color:white;
+	margin-top:10px;
+}
+.services-heading2{
+	text-align:center;
+	padding:30px;
+}
+.services-heading2 h2{
+	text-transform:uppercase;
+	text-align: center;
+    padding: 30px;
+}
+.services-heading2 .separate img{
+	
+    height: 30px;
+    width: 200px;
+    align-items: center;
+}
+.service-section2 .main-column{
+	  display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+.gallery-inner-banner-section{
+	background:url(image/about-breadcrumb.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding-top: 85px;
+	padding-bottom: 85px;
+	text-align: center;
+}
+.gallery-inner-banner-section h2{
+	color:white;
+	margin-top:10px;
+}
+.gallery-inner-banner-section p{
+	color:white;
+	margin-top:10px;
+}
+.gallery-gallery2{
+	padding-bottom:50px;
+}
+.work .work-left-column .main-column{
+	
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 20px;
+}
+.work .work-left-column {
+	display: grid;
+    grid-template-columns: 3fr;
+}
+.work .work-main-column {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 30px;
+    margin-top: 59px;
+    margin-bottom: 20px;
+}
+
+.work .work-right-column .main-column{
+	
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: 10px;
+}
+.work .work-right-column {
+	
+    padding: 20px;
+    background-color: #695a5a1c;
+}
+.work .work-right-column .main-column .right-column p{
+	
+    font-size: 12px;
+    color: #00000069;
+}
+.work2 .work-left-column{
+	
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 10px;
+}
+.work2 .main-column{
+	
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 25px;
+}
+.work2 .main-column .left-column .blog-main-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 20px;
+    margin-bottom: 15px;
+    row-gap: 20px;
+}
+
+
